@@ -39,6 +39,11 @@ if(grid){
   document.querySelector('#next-page').addEventListener('click',()=>{page++;show(true);});
   const initialQuery=new URLSearchParams(location.search).get('q');
   if(initialQuery)search.value=initialQuery;
+  const initialTopic=new URLSearchParams(location.search).get('tema');
+  if(initialTopic&&buttons.some(button=>button.dataset.topicFilter===initialTopic)){
+    topic=initialTopic;
+    buttons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.topicFilter===topic)));
+  }
   show();
   if(location.hash.startsWith('#recurso=')){
     const id=location.hash.slice('#recurso='.length);
@@ -50,7 +55,7 @@ let toastTimer;
 document.querySelectorAll('[data-copy]').forEach(button=>button.addEventListener('click',async()=>{
   const target=document.getElementById(button.dataset.copy);
   const toast=document.querySelector('#copy-status');
-  try{await navigator.clipboard.writeText(target.textContent);toast.textContent='Texto copiado. Sustituye los campos entre corchetes antes de enviarlo.';}
+  try{await navigator.clipboard.writeText(target.textContent);toast.textContent=target.id==='utm-output'?'Enlace copiado.':'Texto copiado. Revisa el contenido y completa los campos pendientes antes de enviarlo.';}
   catch{const range=document.createRange();range.selectNodeContents(target);const selection=getSelection();selection.removeAllRanges();selection.addRange(range);toast.textContent='Texto seleccionado. Usa la opción Copiar de tu dispositivo.';}
   clearTimeout(toastTimer);toastTimer=setTimeout(()=>{toast.textContent='';},5000);
 }));
