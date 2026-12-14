@@ -1,10 +1,12 @@
 # Guías prácticas de IA · Jhonnan Oropeza
 
-Primera guía: **Cómo usar GPT-6.3 Astra**, con ejemplos para marketing y ventas.
+Biblioteca con buscador, filtros por tema y tipo y catálogo alfabético. Incluye la guía **Cómo usar GPT-6.3 Astra** y un mini tutorial de instalación de skills en Codex, Claude Code y Claude/Cowork.
 
 Fuente: HTML, CSS y JavaScript sin dependencias externas. El constructor de prompts se ejecuta en el navegador; sus campos no se envían a ningún servidor.
 
-La guía contiene fuentes oficiales y referencias a los dos videos consultados. Revisión: 12 de diciembre de 2026.
+El catálogo contiene 95 fichas. Se separaron 37 skills de Open Higgsfield, 13 de Instagram, 8 del proyecto Editor IA Pro y las demás skills de los paquetes revisados. Agentes, aplicaciones y conectores tienen su tipo explícito. Revisión de fuentes: 14 de diciembre de 2026.
+
+Identidad: logo JO original de Jhonnan Oropeza; azul #184E87 y celeste #4BAEE1 del logo; amarillo #F3E619 confirmado por el propietario; subtítulo «Marketing estratégico · Ventas digitales + IA».
 
 No contiene datos de leads, credenciales ni transcripciones completas de terceros.
 
@@ -12,4 +14,6 @@ El registro previo y la entrega del enlace se gestionan por separado. Estas pág
 
 ## Publicación
 
-GitHub Pages, rama `main`, carpeta raíz. La guía está en `chatgpt-astra-6-3/`.
+GitHub Pages, rama `main`, carpeta raíz. Portada en `/`, tutorial en `instalar-skills/` y guía en `chatgpt-astra-6-3/`.
+
+Las descargas enlazan a las fuentes de sus autores; un ZIP de repositorio puede incluir varias skills. No se alojan copias de código de terceros ni se afirma haber instalado todas las herramientas.
