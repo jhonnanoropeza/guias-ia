@@ -1,0 +1,86 @@
+[
+  {
+    "nombre": "Remotion Skills",
+    "repositorio": "https://github.com/remotion-dev/skills",
+    "descarga": "https://codeload.github.com/remotion-dev/skills/zip/refs/heads/main",
+    "tipo": "Paquete de skills"
+  },
+  {
+    "nombre": "Manim",
+    "repositorio": "https://github.com/ManimCommunity/manim",
+    "descarga": "https://codeload.github.com/ManimCommunity/manim/zip/refs/heads/main",
+    "tipo": "Biblioteca o proyecto de código"
+  },
+  {
+    "nombre": "Motion Canvas",
+    "repositorio": "https://github.com/motion-canvas/motion-canvas",
+    "descarga": "https://codeload.github.com/motion-canvas/motion-canvas/zip/refs/heads/main",
+    "tipo": "Biblioteca o proyecto de código"
+  },
+  {
+    "nombre": "Motion",
+    "repositorio": "https://github.com/motiondivision/motion",
+    "descarga": "https://codeload.github.com/motiondivision/motion/zip/refs/heads/main",
+    "tipo": "Biblioteca o proyecto de código"
+  },
+  {
+    "nombre": "Anime.js",
+    "repositorio": "https://github.com/juliangarnier/anime",
+    "descarga": "https://codeload.github.com/juliangarnier/anime/zip/refs/heads/master",
+    "tipo": "Biblioteca o proyecto de código"
+  },
+  {
+    "nombre": "Lottie Web",
+    "repositorio": "https://github.com/airbnb/lottie-web",
+    "descarga": "https://codeload.github.com/airbnb/lottie-web/zip/refs/heads/master",
+    "tipo": "Biblioteca o proyecto de código"
+  },
+  {
+    "nombre": "Affect UI",
+    "repositorio": "https://github.com/flohoeller/affectui",
+    "descarga": "https://codeload.github.com/flohoeller/affectui/zip/refs/heads/main",
+    "tipo": "Biblioteca o proyecto de código"
+  },
+  {
+    "nombre": "Lume",
+    "repositorio": "https://github.com/lume/lume",
+    "descarga": "https://codeload.github.com/lume/lume/zip/refs/heads/main",
+    "tipo": "Biblioteca o proyecto de código"
+  },
+  {
+    "nombre": "Two.js",
+    "repositorio": "https://github.com/jonobr1/two.js",
+    "descarga": "https://codeload.github.com/jonobr1/two.js/zip/refs/heads/dev",
+    "tipo": "Biblioteca o proyecto de código"
+  },
+  {
+    "nombre": "Konva",
+    "repositorio": "https://github.com/konvajs/konva",
+    "descarga": "https://codeload.github.com/konvajs/konva/zip/refs/heads/master",
+    "tipo": "Biblioteca o proyecto de código"
+  },
+  {
+    "nombre": "TweenJS",
+    "repositorio": "https://github.com/CreateJS/TweenJS",
+    "descarga": "https://codeload.github.com/CreateJS/TweenJS/zip/refs/heads/master",
+    "tipo": "Biblioteca o proyecto de código"
+  },
+  {
+    "nombre": "Shifty",
+    "repositorio": "https://github.com/jeremyckahn/shifty",
+    "descarga": "https://codeload.github.com/jeremyckahn/shifty/zip/refs/heads/main",
+    "tipo": "Biblioteca o proyecto de código"
+  },
+  {
+    "nombre": "Ola",
+    "repositorio": "https://github.com/franciscop/ola",
+    "descarga": "https://codeload.github.com/franciscop/ola/zip/refs/heads/master",
+    "tipo": "Biblioteca o proyecto de código"
+  },
+  {
+    "nombre": "gifenc",
+    "repositorio": "https://github.com/mattdesl/gifenc",
+    "descarga": "https://codeload.github.com/mattdesl/gifenc/zip/refs/heads/main",
+    "tipo": "Biblioteca o proyecto de código"
+  }
+]
